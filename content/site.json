@@ -1,0 +1,672 @@
+{
+  "_hinweis": "Zentrale Inhaltsdatei der Startseite. Nach jeder Änderung im Projektordner «node build.mjs» ausführen – das erzeugt index.html neu. Quelle aller Angaben: www.nova-care.ch (Stand November 2026).",
+  "seite": {
+    "sprache": "de-CH",
+    "titel": "Spitex novacare Luzern – Pflege und Unterstützung zu Hause",
+    "beschreibung": "Spitex novacare in Luzern: Grundpflege, Behandlungspflege, Betreuung, Palliative Care und Hilfe im Haushalt – damit Sie selbstbestimmt, sicher und würdevoll zu Hause leben können.",
+    "url": "https://www.nova-care.ch/",
+    "vorschau_noindex": true
+  },
+  "marke": {
+    "name": "Spitex novacare GmbH",
+    "kurzname": "novacare",
+    "logo": "assets/img/logo-novacare.svg",
+    "logo_alt": "novacare – weil pflege vertrauen braucht",
+    "logo_breite": 204,
+    "logo_hoehe": 95,
+    "farben": {
+      "_hinweis": "Logo-Verlauf: Grün #72aa3a → Blau #69bdea. «akzent» ist eine abgedunkelte Mischung daraus, damit weisse Schrift darauf gut lesbar bleibt (Kontrast ≥ 4.5:1).",
+      "logo_gruen": "#72aa3a",
+      "logo_blau": "#69bdea",
+      "akzent": "#21695b",
+      "akzent_hover": "#164f45",
+      "akzent_hell": "#e7f3ed",
+      "blau_hell": "#e7f2f8",
+      "hintergrund": "#f9fbfa",
+      "flaeche": "#eef5f2",
+      "text": "#162f2a",
+      "text_gedaempft": "#465e57",
+      "linie": "#d9e6e0"
+    }
+  },
+  "kontakt": {
+    "telefon": "041 240 55 40",
+    "telefon_link": "+41412405540",
+    "telefon_hinweis": "Während der Bürozeiten",
+    "telefon_ausserhalb": "079 333 30 65",
+    "telefon_ausserhalb_link": "+41793333065",
+    "telefon_ausserhalb_hinweis": "Wenn das Büro geschlossen ist, erreichen Sie uns auf dieser Handynummer.",
+    "fax": "041 240 55 41",
+    "email": "info@nova-care.ch",
+    "strasse": "Obergrundstrasse 44",
+    "plz_ort": "6003 Luzern",
+    "karten_link": "https://www.google.com/maps/search/?api=1&query=Obergrundstrasse+44,+6003+Luzern",
+    "ansprechperson": "Sabina Brasnjic",
+    "ansprechperson_funktion": "Inhaberin und Geschäftsführerin"
+  },
+  "buerozeiten": [
+    {
+      "tage": "Montag bis Freitag",
+      "tage_kurz": "Mo–Fr",
+      "zeiten": [
+        "07:30 – 12:00 Uhr",
+        "13:30 – 17:00 Uhr"
+      ]
+    }
+  ],
+  "navigation": [
+    {
+      "text": "Angebot",
+      "kinder": [
+        {
+          "text": "Dienstleistungen",
+          "ziel": "dienstleistungen.html",
+          "info": "Pflege, Betreuung und Haushalt"
+        },
+        {
+          "text": "Palliativpflege und Betreuung",
+          "ziel": "palliativpflege.html",
+          "info": "Begleitung in schwierigen Lebensphasen"
+        },
+        {
+          "text": "Geborgenheit bei Demenz",
+          "ziel": "demenz.html",
+          "info": "Vertraute Betreuung zu Hause"
+        },
+        {
+          "text": "Kosten und Tarife",
+          "ziel": "kosten-und-tarife.html",
+          "info": "Krankenkasse und Preise"
+        },
+        {
+          "text": "Ärztliche Anordnung",
+          "ziel": "aerztliche-anordnung.html",
+          "info": "Formular für Ärztinnen und Ärzte"
+        }
+      ]
+    },
+    {
+      "text": "Über uns",
+      "kinder": [
+        {
+          "text": "Leitbild",
+          "ziel": "leitbild.html",
+          "info": "Wofür wir stehen"
+        },
+        {
+          "text": "Unser Team",
+          "ziel": "team.html",
+          "info": "Kompetent und menschlich"
+        },
+        {
+          "text": "Qualität",
+          "ziel": "qualitaet.html",
+          "info": "Sicher und gut aufgehoben"
+        }
+      ]
+    },
+    {
+      "text": "Karriere",
+      "ziel": "karriere.html"
+    },
+    {
+      "text": "Kontakt",
+      "ziel": "kontakt.html"
+    }
+  ],
+  "hero": {
+    "vorzeile": "Spitex novacare · Luzern",
+    "titel": "Pflege und Unterstützung zu Hause in Luzern",
+    "titel_akzent": "zu Hause in Luzern",
+    "text": "Wir begleiten Sie und Ihre Angehörigen mit Fachwissen und Herz – damit Sie so lange wie möglich selbstbestimmt, sicher und würdevoll in Ihrer vertrauten Umgebung leben können.",
+    "button_anrufen": "Jetzt anrufen",
+    "link_leistungen": "Leistungen ansehen",
+    "hinweis": "Von allen Krankenkassen anerkannt",
+    "bild": {
+      "_platzhalter": "AUSTAUSCHBARES MOTIV – Symbolbild von Unsplash (Unsplash-Lizenz), zeigt NICHT das novacare-Team. Vor Livegang durch ein freigegebenes Originalfoto ersetzen und «symbolbild» auf false setzen.",
+      "klein": "assets/img/platzhalter/hero-pflege-800.jpg",
+      "gross": "assets/img/platzhalter/hero-pflege-1400.jpg",
+      "breite": 1400,
+      "hoehe": 1750,
+      "alt": "Zwei Hände halten einander ruhig und vertraut.",
+      "symbolbild": true
+    }
+  },
+  "leistungen": {
+    "titel": "Unsere Leistungen",
+    "einleitung": "Wir unterstützen Sie dort, wo Sie Hilfe brauchen – von der Abklärung bis zur Begleitung im Alltag.",
+    "liste": [
+      {
+        "icon": "beratung",
+        "titel": "Beratung & Koordination",
+        "text": "Wir klären Ihren Pflegebedarf ab und organisieren die passende Unterstützung. Dabei arbeiten wir eng mit Ärztinnen, Ärzten und Fachstellen zusammen.",
+        "anker": "beratung",
+        "punkte": [
+          "Abklärung des Pflegebedarfs",
+          "Organisation der passenden Unterstützung",
+          "Zusammenarbeit mit Ärztinnen, Ärzten und Fachstellen"
+        ]
+      },
+      {
+        "icon": "behandlung",
+        "titel": "Behandlungspflege",
+        "text": "Medikamentengabe, Wundversorgung, Infusionen und weitere medizinische Leistungen. Immer nach ärztlicher Verordnung.",
+        "anker": "behandlungspflege",
+        "punkte": [
+          "Medikamentengabe",
+          "Wundversorgung",
+          "Infusionen",
+          "weitere medizinische Leistungen nach ärztlicher Verordnung"
+        ]
+      },
+      {
+        "icon": "grundpflege",
+        "titel": "Grundpflege",
+        "text": "Unterstützung bei Körperpflege, Ernährung und Mobilität. So bleiben Sie im Alltag möglichst selbstständig.",
+        "anker": "grundpflege",
+        "punkte": [
+          "Unterstützung bei der Körperpflege",
+          "Ernährung",
+          "Mobilität",
+          "Selbstständigkeit im Alltag"
+        ]
+      },
+      {
+        "icon": "betreuung",
+        "titel": "Betreuung & Entlastung",
+        "text": "Begleitung und Gesellschaft, auch bei Demenz oder psychischen Erkrankungen. Wir entlasten Angehörige, wenn sie Unterstützung brauchen.",
+        "anker": "betreuung",
+        "punkte": [
+          "individuelle Begleitung und Gesellschaft",
+          "Entlastung von Angehörigen",
+          "Unterstützung bei Demenz oder psychischen Erkrankungen"
+        ],
+        "link": {
+          "text": "Mehr zur Betreuung bei Demenz",
+          "ziel": "demenz.html"
+        }
+      },
+      {
+        "icon": "palliativ",
+        "titel": "Palliative Care",
+        "text": "Fachgerechte Pflege, Symptomkontrolle und Begleitung in schwierigen Lebensphasen. Für Betroffene und ihre Angehörigen.",
+        "anker": "palliative-care",
+        "punkte": [
+          "fachgerechte Pflege",
+          "Symptomkontrolle",
+          "Begleitung in schwierigen Lebensphasen"
+        ],
+        "link": {
+          "text": "Mehr zur Palliativpflege",
+          "ziel": "palliativpflege.html"
+        }
+      },
+      {
+        "icon": "haushalt",
+        "titel": "Haushalt & Begleitdienste",
+        "text": "Haushaltshilfe, Einkäufe sowie Fahr- und Begleitdienste. Auf Wunsch beraten wir Sie auch zu Hilfsmitteln.",
+        "anker": "haushalt",
+        "punkte": [
+          "Haushaltshilfe",
+          "Einkäufe",
+          "Fahr- und Begleitdienste",
+          "Beratung zu Hilfsmitteln"
+        ]
+      }
+    ],
+    "kosten_hinweis": "Ärztlich angeordnete Pflegeleistungen sind durch die Grundversicherung der Krankenkasse gedeckt.",
+    "kosten_link_text": "Kosten und Tarife",
+    "kosten_link": "kosten-und-tarife.html",
+    "alle_link": {
+      "text": "Alle Dienstleistungen",
+      "ziel": "dienstleistungen.html"
+    }
+  },
+  "schwerpunkte": {
+    "vorzeile": "Schwerpunkte",
+    "titel": "Begleitung in besonderen Lebenslagen",
+    "eintraege": [
+      {
+        "id": "palliativ",
+        "icon": "palliativ",
+        "titel": "Palliativpflege und Betreuung",
+        "absaetze": [
+          "Wir begleiten schwerkranke Menschen ganzheitlich – nicht als Sterbende, sondern als Lebende mit ihrer eigenen Geschichte. Unser Ziel ist die bestmögliche Lebensqualität in der verbleibenden Lebenszeit.",
+          "Wünsche, Abmachungen und Rituale besprechen wir mit Ihnen und Ihren Bezugspersonen und integrieren sie, wenn immer möglich, in den Alltag."
+        ],
+        "punkte_titel": "Grossen Wert legen wir auf",
+        "punkte": [
+          "eine tragfähige Kommunikation mit Angehörigen, Ärztinnen, Ärzten und Fachstellen",
+          "eine angepasste Schmerztherapie",
+          "das körperliche und seelische Wohlbefinden",
+          "Spiritualität und religiöse Bedürfnisse",
+          "die Begleitung beim Sterben und die Betreuung der Angehörigen danach"
+        ],
+        "zitat": "Sterben ist erlaubt und gehört zum Leben.",
+        "link": {
+          "text": "Mehr erfahren",
+          "ziel": "palliativpflege.html"
+        }
+      },
+      {
+        "id": "demenz",
+        "icon": "betreuung",
+        "titel": "Geborgenheit für Menschen mit Demenz",
+        "absaetze": [
+          "Der Verstand geht – die Gefühle aber bleiben. Wir nehmen Menschen mit Demenz als Menschen wahr, indem wir ihre Sicht der Realität übernehmen.",
+          "Es geht uns nicht in erster Linie darum, das Leben zu verlängern, sondern die Lebensqualität zu entfalten und zu erhöhen."
+        ],
+        "punkte_titel": "Was uns wichtig ist",
+        "punkte": [
+          "so lange wie möglich im vertrauten Zuhause leben",
+          "liebevolle Betreuung durch bekannte und vertraute Fachpersonen",
+          "Entlastung der Angehörigen, sobald sie professionelle Unterstützung brauchen"
+        ],
+        "link": {
+          "text": "Mehr erfahren",
+          "ziel": "demenz.html"
+        }
+      }
+    ]
+  },
+  "kosten": {
+    "_hinweis": "Tarife von www.nova-care.ch übernommen. Die Website nennt für den Höchstbetrag «Stand 2020» – vor Livegang mit novacare prüfen.",
+    "vorzeile": "Kosten und Tarife",
+    "titel": "Transparente Kosten",
+    "einleitung": "Wir sind von allen Krankenkassen anerkannt. Ärztlich angeordnete Pflegeleistungen sind durch die Grundversicherung gedeckt.",
+    "beteiligung": "Zusätzlich zu Franchise und Selbstbehalt gilt eine Patientenbeteiligung von 20 % der verrechneten Pflegekosten nach Krankenpflege-Leistungsverordnung (KLV). Im Kanton Luzern beträgt sie höchstens CHF 15.35 pro Tag.",
+    "tabellen": [
+      {
+        "titel": "Krankenkassenpflichtige Leistungen (KLV)",
+        "spalte": "Preis pro Stunde",
+        "zeilen": [
+          {
+            "leistung": "Abklärung und Beratung",
+            "preis": "CHF 76.90"
+          },
+          {
+            "leistung": "Behandlungspflege",
+            "preis": "CHF 63.00"
+          },
+          {
+            "leistung": "Grundpflege",
+            "preis": "CHF 52.60"
+          }
+        ]
+      },
+      {
+        "titel": "Nicht krankenkassenpflichtige Leistungen",
+        "spalte": "Preis",
+        "zeilen": [
+          {
+            "leistung": "Bedarfsabklärung",
+            "preis": "CHF 65.–",
+            "einheit": "pro Stunde"
+          },
+          {
+            "leistung": "Hauswirtschaftliche Leistungen",
+            "hinweis": "Kosten tragen Sie selbst oder Ihre Zusatzversicherung.",
+            "preis": "CHF 60.–",
+            "einheit": "pro Stunde"
+          },
+          {
+            "leistung": "Medikamentenabholung (Apotheke / Arzt)",
+            "preis": "CHF 20.–",
+            "einheit": "pro Einsatz"
+          },
+          {
+            "leistung": "Betreuung / Begleitung ausser Haus",
+            "hinweis": "Wird nicht von der Krankenkasse übernommen.",
+            "preis": "CHF 60.–",
+            "einheit": "pro Stunde"
+          }
+        ]
+      }
+    ],
+    "anordnung": {
+      "titel": "Ärztliche Anordnung",
+      "text": "Für Ärztinnen und Ärzte: Das Formular «Ärztliche Anordnung für Spitex-Leistungen (Art. 7 KLV)» steht als PDF zum Download bereit.",
+      "datei": "assets/docs/aerztliche-anordnung-novacare.pdf",
+      "datei_text": "Formular herunterladen",
+      "datei_info": "PDF, 175 KB",
+      "zsr": "A949603"
+    }
+  },
+  "ueber_uns": {
+    "vorzeile": "Über novacare",
+    "titel": "Der Mensch im Mittelpunkt",
+    "absaetze": [
+      "Für uns sind Sie nicht Patientin, Patient oder Kunde, sondern ein Mensch mit eigener Geschichte und eigenen Bedürfnissen. Unser Ziel ist es, Ihre Lebensqualität zu erhalten und Ihre Selbstständigkeit zu fördern.",
+      "So können Sie so lange wie möglich selbstbestimmt, sicher und würdevoll zu Hause leben – und Ihre Angehörigen wissen Sie gut begleitet."
+    ],
+    "werte": [
+      {
+        "titel": "Vertrauen",
+        "text": "Fachkompetenz, Empathie und Verlässlichkeit prägen unser Handeln."
+      },
+      {
+        "titel": "Nähe",
+        "text": "Wir reagieren schnell, vernetzt und einfühlsam."
+      },
+      {
+        "titel": "Selbstständigkeit",
+        "text": "Wir erhalten Lebensqualität und fördern Eigenständigkeit."
+      },
+      {
+        "titel": "Respekt",
+        "text": "Unsere Mitarbeitenden verbinden Professionalität mit Herz."
+      }
+    ],
+    "leitsatz": "weil pflege vertrauen braucht",
+    "link": {
+      "text": "Zum Leitbild",
+      "ziel": "leitbild.html"
+    }
+  },
+  "team": {
+    "vorzeile": "Unternehmen",
+    "titel": "Kompetent und menschlich",
+    "karten": [
+      {
+        "id": "team",
+        "icon": "betreuung",
+        "titel": "Unser Team",
+        "text": "Bei uns arbeiten diplomierte Pflegefachpersonen und engagierte Pflegehilfen Hand in Hand. Gemeinsam verbinden wir Fachwissen mit Empathie, Geduld und Menschlichkeit – und schaffen eine Atmosphäre des Vertrauens.",
+        "link": {
+          "text": "Unser Team",
+          "ziel": "team.html"
+        }
+      },
+      {
+        "id": "qualitaet",
+        "icon": "qualitaet",
+        "titel": "Qualität",
+        "text": "Qualität steht bei uns an erster Stelle, damit Sie sich jederzeit sicher und gut aufgehoben fühlen. Gut ausgebildete Mitarbeitende, regelmässige Schulungen und kontinuierliche Verbesserungen sorgen dafür.",
+        "link": {
+          "text": "Mehr zur Qualität",
+          "ziel": "qualitaet.html"
+        }
+      }
+    ],
+    "leitung": "Geführt von Sabina Brasnjic, Inhaberin und Geschäftsführerin."
+  },
+  "karriere": {
+    "_hinweis": "Von der Stellenseite übernommen. Den Satz zur Bevorzugung «in der Schweiz verwurzelter Personen» bewusst nicht übernommen – mit novacare klären.",
+    "vorzeile": "Karriere",
+    "titel": "Arbeiten bei novacare",
+    "text": "Wir sind offen für Spontanbewerbungen von Fachpersonen aus Pflege und Betreuung.",
+    "profil_titel": "Unser Mindestprofil",
+    "profil": [
+      "SRK-Ausbildung oder mindestens zwei Jahre Berufserfahrung in Pflege und Betreuung",
+      "sehr gute Deutschkenntnisse in Wort und Schrift",
+      "gültiger Fahrausweis und eigenes Auto"
+    ],
+    "lehrstellen": "Wir begleiten ausschliesslich Erwachsene in der verkürzten beruflichen Grundausbildung und bieten deshalb keine Lehrstellen an.",
+    "button": "Bewerbung per E-Mail senden",
+    "betreff": "Spontanbewerbung",
+    "post": "Gerne auch per Post an unsere Adresse."
+  },
+  "kontakt_abschnitt": {
+    "vorzeile": "Kontakt",
+    "titel": "Wir sind für Sie da",
+    "text": "Rufen Sie uns an oder schreiben Sie uns. Gemeinsam klären wir, welche Unterstützung zu Ihnen passt."
+  },
+  "footer": {
+    "rechtstexte": []
+  },
+  "gut_zu_wissen": {
+    "vorzeile": "Gut zu wissen",
+    "titel": "Weitere Informationen",
+    "karten": [
+      {
+        "icon": "franken",
+        "titel": "Kosten und Tarife",
+        "text": "Wir sind von allen Krankenkassen anerkannt. Hier finden Sie unsere Tarife im Überblick.",
+        "link": {
+          "text": "Tarife ansehen",
+          "ziel": "kosten-und-tarife.html"
+        }
+      },
+      {
+        "icon": "dokument",
+        "titel": "Ärztliche Anordnung",
+        "text": "Für Ärztinnen und Ärzte: das Formular für Spitex-Leistungen nach Art. 7 KLV als PDF.",
+        "link": {
+          "text": "Zum Formular",
+          "ziel": "aerztliche-anordnung.html"
+        }
+      },
+      {
+        "icon": "karriere",
+        "titel": "Karriere",
+        "text": "Wir sind offen für Spontanbewerbungen von Fachpersonen aus Pflege und Betreuung.",
+        "link": {
+          "text": "Mehr zur Karriere",
+          "ziel": "karriere.html"
+        }
+      }
+    ]
+  },
+  "seiten": {
+    "dienstleistungen": {
+      "datei": "dienstleistungen.html",
+      "gruppe": "Angebot",
+      "titel": "Dienstleistungen",
+      "meta": "Die Dienstleistungen der Spitex novacare in Luzern: Beratung, Behandlungspflege, Grundpflege, Betreuung, Palliative Care sowie Haushalt und Begleitdienste.",
+      "h1": "Unsere Dienstleistungen",
+      "lead": "Wir unterstützen Sie dort, wo Sie Hilfe brauchen – von der Abklärung bis zur Begleitung im Alltag.",
+      "abschluss": "Bei novacare stehen Qualität, Nähe und Vertrauen im Mittelpunkt – weil jeder Mensch einzigartig ist."
+    },
+    "palliativpflege": {
+      "datei": "palliativpflege.html",
+      "gruppe": "Angebot",
+      "titel": "Palliativpflege und Betreuung",
+      "meta": "Palliativpflege und Betreuung zu Hause in Luzern: Spitex novacare begleitet schwerkranke Menschen und ihre Angehörigen ganzheitlich.",
+      "h1": "Palliativpflege und Betreuung",
+      "lead": "Diese Zusammenfassung richtet sich an Klientinnen und Klienten, Angehörige und interessierte Personen. Für weitere Informationen sind wir jederzeit gerne für Sie da.",
+      "bloecke": [
+        {
+          "h2": "Was Palliativpflege bedeutet",
+          "absaetze": [
+            "Palliation ist die aktive und ganzheitliche Pflege und Betreuung von schwerkranken und pflegebedürftigen Menschen bis zu ihrem Tod. Sie begreift den Menschen nicht als Sterbenden, sondern als Lebenden – als Wesen mit individueller Lebensgeschichte, geprägt von einmaligen Anlagen, Erlebnissen und Erfahrungen.",
+            "Nicht die Lebenserwartung entscheidet darüber, ob jemand palliative Pflege und Betreuung braucht, sondern das Ausmass der Wünsche und der Hilfsbedürftigkeit."
+          ]
+        },
+        {
+          "h2": "Unsere Philosophie",
+          "zitat": "Sterben ist erlaubt und gehört zum Leben.",
+          "absaetze": [
+            "Wir erachten das Sterben als natürliches Ereignis, das zum Leben gehört. Dabei unterstützen wir Sie, damit Sie in der verbleibenden Lebenszeit die bestmögliche Lebensqualität erfahren.",
+            "Wünsche, Abmachungen und Rituale besprechen wir, wenn immer möglich, mit Ihnen und Ihren Bezugspersonen und integrieren sie in den Alltag. Die Gesamtsituation überprüfen wir dabei immer wieder."
+          ]
+        },
+        {
+          "h2": "Grossen Wert legen wir auf",
+          "punkte": [
+            "eine tragfähige Kommunikation zwischen Klientinnen und Klienten, Angehörigen, Ärztinnen und Ärzten, Pflegenden und weiteren Stellen",
+            "eine angepasste Schmerztherapie",
+            "das körperliche und seelische Wohlbefinden",
+            "die Spiritualität und die religiösen Bedürfnisse",
+            "das begleitete Sterben und die Betreuung der Angehörigen nach dem Tod"
+          ]
+        },
+        {
+          "h2": "Gemeinsam unterwegs",
+          "absaetze": [
+            "Dies erfordert Zeit für Gespräche, Betreuung und Begleitung. Wir sind dankbar für eine gute Zusammenarbeit und offene Gespräche, aber auch für Ideen und Mithilfe in der Umsetzung – damit unsere Klientinnen und Klienten in ihrer verbleibenden Lebenszeit eine bestmögliche Lebensqualität erfahren dürfen."
+          ]
+        }
+      ]
+    },
+    "demenz": {
+      "datei": "demenz.html",
+      "gruppe": "Angebot",
+      "titel": "Geborgenheit für Menschen mit Demenz",
+      "meta": "Betreuung von Menschen mit Demenz zu Hause in Luzern: Spitex novacare schafft Geborgenheit und entlastet Angehörige.",
+      "h1": "Geborgenheit für Menschen mit Demenz",
+      "lead": "Der Verstand geht – die Gefühle aber bleiben.",
+      "bloecke": [
+        {
+          "h2": "Unsere Leitideen",
+          "absaetze": [
+            "Menschen mit Demenz ziehen sich in ihre eigene Welt zurück. Sie verlieren ihr soziales Netz, und ihre Mitwelt geht auf Distanz.",
+            "Wichtig ist jetzt ein Perspektivenwechsel: Wir nehmen die erkrankte Person als Menschen wahr, indem wir ihre Sicht der Realität übernehmen."
+          ]
+        },
+        {
+          "h2": "Geborgen im vertrauten Zuhause",
+          "absaetze": [
+            "Dazu gehört zunächst, dass Menschen mit Demenz so lange wie möglich in ihrem vertrauten Zuhause leben können. Geborgen fühlen sie sich aber erst, wenn sie liebevoll von Fachpersonen betreut werden, die ihnen bekannt und verbunden sind.",
+            "So können wir auch die Angehörigen entlasten, sobald sie professionelle Unterstützung brauchen."
+          ]
+        },
+        {
+          "h2": "Lebensqualität im Mittelpunkt",
+          "absaetze": [
+            "Es geht nicht in erster Linie darum, das Leben zu verlängern. Wir tragen vielmehr dazu bei, die Lebensbedingungen von Menschen mit Demenz zu verbessern – ihre Lebensqualität zu entfalten und zu erhöhen."
+          ]
+        }
+      ]
+    },
+    "kosten": {
+      "datei": "kosten-und-tarife.html",
+      "gruppe": "Angebot",
+      "titel": "Kosten und Tarife",
+      "meta": "Kosten und Tarife der Spitex novacare in Luzern: von allen Krankenkassen anerkannt. Tarife für KLV-Leistungen und weitere Dienstleistungen.",
+      "h1": "Kosten und Tarife",
+      "lead": "Wir sind von allen Krankenkassen anerkannt. Ärztlich angeordnete Pflegeleistungen sind durch die Grundversicherung gedeckt."
+    },
+    "anordnung": {
+      "datei": "aerztliche-anordnung.html",
+      "gruppe": "Angebot",
+      "titel": "Ärztliche Anordnung",
+      "meta": "Formular «Ärztliche Anordnung für Spitex-Leistungen (Art. 7 KLV)» der Spitex novacare Luzern als PDF.",
+      "h1": "Ärztliche Anordnung",
+      "lead": "Für Ärztinnen und Ärzte: das Formular für Spitex-Leistungen nach Art. 7 KLV.",
+      "bloecke": [
+        {
+          "h2": "Das Formular",
+          "absaetze": [
+            "Das Formular «Ärztliche Anordnung für Spitex-Leistungen (Art. 7 KLV)» ist bereits mit den Angaben der Spitex novacare GmbH und unserer ZSR-Nummer vorausgefüllt."
+          ]
+        },
+        {
+          "h2": "Bedarfsmeldung",
+          "absaetze": [
+            "Bei einem erwarteten Pflegeaufwand von 60 Stunden oder mehr pro Quartal ist die Bedarfsmeldung innert 8 Arbeitstagen seit der Bedarfsabklärung dem Krankenversicherer einzureichen."
+          ]
+        }
+      ]
+    },
+    "leitbild": {
+      "datei": "leitbild.html",
+      "gruppe": "Über uns",
+      "titel": "Leitbild",
+      "meta": "Das Leitbild der Spitex novacare in Luzern: der Mensch im Mittelpunkt, Pflege mit Vertrauen, Qualität und Nähe.",
+      "h1": "Leitbild",
+      "lead": "Unsere Vision: Wir ermöglichen Menschen, so lange wie möglich selbstbestimmt, sicher und würdevoll zu Hause zu leben.",
+      "punkte": [
+        {
+          "titel": "Der Mensch im Mittelpunkt",
+          "text": "Wir sehen nicht Patienten oder Kunden, sondern individuelle Persönlichkeiten mit eigenen Bedürfnissen."
+        },
+        {
+          "titel": "Pflege mit Vertrauen",
+          "text": "Fachkompetenz, Empathie und Verlässlichkeit prägen unser Handeln."
+        },
+        {
+          "titel": "Qualität und Nähe",
+          "text": "Wir reagieren schnell, vernetzt und einfühlsam – rund um die Uhr."
+        },
+        {
+          "titel": "Stärkung der Selbstständigkeit",
+          "text": "Unser Ziel ist es, Lebensqualität zu erhalten und Eigenständigkeit zu fördern."
+        },
+        {
+          "titel": "Engagiertes Team",
+          "text": "Unsere Mitarbeitenden verbinden Professionalität mit Herz und schaffen eine Atmosphäre des Respekts."
+        }
+      ]
+    },
+    "team": {
+      "datei": "team.html",
+      "gruppe": "Über uns",
+      "titel": "Unser Team",
+      "meta": "Das Team der Spitex novacare in Luzern: diplomierte Pflegefachpersonen und engagierte Pflegehilfen – kompetent und menschlich.",
+      "h1": "Unser Team",
+      "lead": "Kompetent und menschlich.",
+      "bloecke": [
+        {
+          "h2": "Hand in Hand",
+          "absaetze": [
+            "Bei der Spitex novacare GmbH arbeiten diplomierte Pflegefachpersonen und engagierte Pflegehilfen Hand in Hand. Gemeinsam verbinden wir Fachwissen mit Empathie, Geduld und Menschlichkeit.",
+            "Unser Team begleitet Sie zuverlässig im Alltag, unterstützt Sie bei Pflege und Betreuung und schafft eine Atmosphäre des Vertrauens."
+          ],
+          "zitat": "novacare – weil Pflege Vertrauen braucht."
+        }
+      ],
+      "leitung_titel": "Geschäftsleitung"
+    },
+    "qualitaet": {
+      "datei": "qualitaet.html",
+      "gruppe": "Über uns",
+      "titel": "Qualität",
+      "meta": "Qualität bei der Spitex novacare in Luzern: gut ausgebildete Mitarbeitende, regelmässige Schulungen und kontinuierliche Verbesserung.",
+      "h1": "Qualität",
+      "lead": "Bei uns steht Qualität an erster Stelle.",
+      "bloecke": [
+        {
+          "h2": "Sicher und gut aufgehoben",
+          "absaetze": [
+            "Wir setzen auf höchste Standards in der Pflege und Betreuung, damit Sie sich jederzeit sicher und gut aufgehoben fühlen."
+          ]
+        },
+        {
+          "h2": "Mit Herzblut und Fachwissen",
+          "absaetze": [
+            "Unsere Mitarbeitenden sind bestens ausgebildet, engagiert und arbeiten mit Herzblut, um individuelle Bedürfnisse professionell und respektvoll zu erfüllen.",
+            "Regelmässige Schulungen und kontinuierliche Verbesserungen gewährleisten eine Pflegequalität, die Vertrauen schafft."
+          ]
+        }
+      ]
+    },
+    "karriere": {
+      "datei": "karriere.html",
+      "gruppe": null,
+      "titel": "Karriere",
+      "meta": "Karriere bei der Spitex novacare in Luzern: Spontanbewerbungen von Fachpersonen aus Pflege und Betreuung sind willkommen.",
+      "h1": "Karriere bei novacare",
+      "lead": "Die Zukunft gehört den Mutigen und Klugen.",
+      "bloecke": [
+        {
+          "h2": "Spontanbewerbungen willkommen",
+          "absaetze": [
+            "Um unsere Nachhaltigkeit in der Personalbewirtschaftung zu stärken, ist novacare offen für Spontanbewerbungen."
+          ]
+        },
+        {
+          "h2": "Unser Mindestprofil",
+          "punkte": [
+            "SRK-Ausbildung oder mindestens zwei Jahre Berufserfahrung in Pflege und Betreuung",
+            "sehr gute Deutschkenntnisse in Wort und Schrift",
+            "gültiger Fahrausweis und eigenes Auto"
+          ]
+        },
+        {
+          "h2": "Lehrstellen",
+          "absaetze": [
+            "Da wir ausschliesslich Erwachsene in der verkürzten beruflichen Grundausbildung begleiten, können wir keine Lehrstellen anbieten."
+          ]
+        }
+      ]
+    },
+    "kontakt": {
+      "datei": "kontakt.html",
+      "gruppe": null,
+      "titel": "Kontakt",
+      "meta": "Kontakt Spitex novacare GmbH, Obergrundstrasse 44, 6003 Luzern. Telefon 041 240 55 40, Bürozeiten Montag bis Freitag.",
+      "h1": "Kontakt",
+      "lead": "Rufen Sie uns an oder schreiben Sie uns. Gemeinsam klären wir, welche Unterstützung zu Ihnen passt."
+    }
+  }
+}
